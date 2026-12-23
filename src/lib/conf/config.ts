@@ -1,10 +1,10 @@
 import { TreeArtConfig, TreeArtPage, TreeType } from './TreeArtConfig';
 import { get } from 'svelte/store';
-import { page } from '$lib/pages.svelte';
+import { page } from '#lib/pages.svelte.ts';
 import { selections, selectItem } from '../interpreter';
 import type { BaseData } from '../../types/data';
 import type { ButtonOption } from '../../types/options';
-import { MultiSelectData } from '$lib/multi-select';
+import { MultiSelectData } from '#lib/multi-select.ts';
 
 const config: TreeArtConfig = new TreeArtConfig();
 

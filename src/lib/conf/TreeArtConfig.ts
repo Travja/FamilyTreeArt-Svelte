@@ -6,7 +6,7 @@ import type {
   ItemOption,
   TextOption
 } from '../../types/options';
-import type { MultiSelectData } from '$lib/multi-select';
+import type { MultiSelectData } from '#lib/multi-select.ts';
 import type { Prereqs } from '../../types/data';
 
 export class TreeArtConfig {

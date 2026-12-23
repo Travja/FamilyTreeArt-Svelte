@@ -26,7 +26,7 @@ class CanvasManager {
     this.lastUpdate = new Date().getTime();
     if (this.time) window.clearTimeout(this.time);
 
-    this.time = setTimeout(async () => {
+    this.time = window.setTimeout(async () => {
       if (new Date().getTime() - this.lastUpdate < 400) return;
 
       await this.renderCanvas(composite);

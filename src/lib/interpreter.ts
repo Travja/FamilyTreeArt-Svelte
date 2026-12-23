@@ -1,5 +1,5 @@
-import type { TreeArtPage } from '$lib/conf/TreeArtConfig';
-import { config } from '$lib/conf/config';
+import type { TreeArtPage } from '#lib/conf/TreeArtConfig.ts';
+import { config } from '#lib/conf/config.ts';
 import type { Writable } from 'svelte/store';
 import { get, writable } from 'svelte/store';
 import { canvasManager } from './canvas-manager';

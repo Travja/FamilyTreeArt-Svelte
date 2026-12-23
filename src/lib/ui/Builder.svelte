@@ -1,15 +1,15 @@
 <script lang='ts'>
   import { onDestroy, onMount } from 'svelte';
-  import { config } from '$lib/conf/config';
-  import { selections, totalCost } from '$lib/interpreter';
-  import { currentPage, page, PageHelper, visitedLast } from '$lib/pages.svelte';
-  import { svgStyle } from '$lib/conf/fonts';
+  import { config } from '#lib/conf/config.ts';
+  import { selections, totalCost } from '#lib/interpreter.ts';
+  import { currentPage, page, PageHelper, visitedLast } from '#lib/pages.svelte.ts';
+  import { svgStyle } from '#lib/conf/fonts.ts';
   import type { Unsubscriber } from 'svelte/store';
   import { fade } from 'svelte/transition';
-  import { canvasManager, customSvg, loading, myCanvas } from '$lib/canvas-manager';
-  import PayPalWidget from '$lib/ui/PayPalWidget.svelte';
-  import CouponBox from '$lib/ui/CouponBox.svelte';
-  import { isBaseData } from '$lib/conf/util.js';
+  import { canvasManager, customSvg, loading, myCanvas } from '#lib/canvas-manager.ts';
+  import PayPalWidget from '#lib/ui/PayPalWidget.svelte';
+  import CouponBox from '#lib/ui/CouponBox.svelte';
+  import { isBaseData } from '#lib/conf/util.ts';
 
   interface Props {
     pageHelper: PageHelper;
