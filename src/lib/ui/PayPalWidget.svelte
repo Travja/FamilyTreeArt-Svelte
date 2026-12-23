@@ -16,7 +16,7 @@
   import { config } from '../conf/config';
   import { api } from '../api';
   import { goto } from '$app/navigation';
-  import FancyInput from '$lib/ui/FancyInput.svelte';
+  import FancyInput from '#lib/ui/FancyInput.svelte';
   import type { components } from '@paypal/paypal-js/types/apis/openapi/checkout_orders_v2';
   import type { BaseData } from '../../types/data';
 

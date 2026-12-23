@@ -1,4 +1,4 @@
-import { TreeType } from '$lib/conf/TreeArtConfig';
+import { TreeType } from '#lib/conf/TreeArtConfig.ts';
 
 export interface BaseData {
   prereq?: Prereqs;

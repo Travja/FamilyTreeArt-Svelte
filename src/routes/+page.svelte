@@ -1,11 +1,11 @@
 <script lang='ts'>
-  import Builder from '$lib/ui/Builder.svelte';
-  import { currentPage, page, PageHelper } from '$lib/pages.svelte';
-  import ShopPage from '$lib/pages/ShopPage.svelte';
+  import Builder from '#lib/ui/Builder.svelte';
+  import { currentPage, page, PageHelper } from '#lib/pages.svelte.ts';
+  import ShopPage from '#lib/pages/ShopPage.svelte';
   import { onDestroy, onMount } from 'svelte';
-  import { deleteCache, hasPreviousSelections, loadPrevious } from '$lib/data-store';
+  import { deleteCache, hasPreviousSelections, loadPrevious } from '#lib/data-store.ts';
   import { slide } from 'svelte/transition';
-  import { multiSelectEntries, selections } from '$lib/interpreter';
+  import { multiSelectEntries, selections } from '#lib/interpreter.ts';
 
   let shopComponent: ShopPage = $state();
   let pageHelper: PageHelper = new PageHelper();

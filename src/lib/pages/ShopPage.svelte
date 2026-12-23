@@ -1,6 +1,6 @@
 <!--suppress XmlDuplicatedId -->
 <script lang='ts'>
-  import type { TreeArtPage } from '$lib/conf/TreeArtConfig';
+  import type { TreeArtPage } from '#lib/conf/TreeArtConfig.ts';
   import {
     calculateTotal,
     deleteMulti,
@@ -16,12 +16,12 @@
     selectItem,
     selectMultiSelect,
     unset
-  } from '$lib/interpreter';
+  } from '#lib/interpreter.ts';
   import { onDestroy, onMount } from 'svelte';
-  import { config } from '$lib/conf/config';
+  import { config } from '#lib/conf/config.ts';
   import { currentPage, page } from '../pages.svelte';
   import { get, type Unsubscriber } from 'svelte/store';
-  import { coupon, couponValue } from '$lib/coupon-manager';
+  import { coupon, couponValue } from '#lib/coupon-manager.ts';
   import {
     hasSummaryText,
     isButtonOption,
@@ -31,9 +31,9 @@
     isNumOption,
     isTextLongOption,
     isTextOption
-  } from '$lib/conf/util';
+  } from '#lib/conf/util.ts';
   import type { ButtonOption, ImageOption, ItemOption, TextOption } from '../../types/options';
-  import type { MultiSelectData } from '$lib/multi-select';
+  import type { MultiSelectData } from '#lib/multi-select.ts';
   import type { BaseData } from '../../types/data';
 
   let loading = $state(true);
